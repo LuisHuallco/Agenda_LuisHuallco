@@ -1,0 +1,70 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Estilos globales de la aplicación Agenda.
+ */
+
+/* Estilos base necesarios para los componentes de Ionic */
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Utilidades de Ionic */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/* Tema oscuro del sistema */
+@import "@ionic/angular/css/palettes/dark.system.css";
+
+/* Modal de crear cuenta */
+ion-modal {
+  --width: 92vw;
+  --max-width: 460px;
+  --height: 82vh;
+  --max-height: 560px;
+  --border-radius: 18px;
+  --backdrop-opacity: 0.55;
+}
+
+ion-modal::part(content) {
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+ion-modal::part(backdrop) {
+  backdrop-filter: blur(5px);
+}
+
+ion-modal ion-header ion-toolbar {
+  --background: #183153;
+  --color: #ffffff;
+}
+
+ion-modal ion-content {
+  --background: #f3f6fb;
+  --color: #172033;
+}
+
+ion-modal ion-input {
+  display: block;
+  min-height: 54px;
+  margin: 8px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  --background: #ffffff;
+  --color: #172033;
+  --padding-start: 12px;
+  --padding-end: 12px;
+}
+
+ion-modal ion-button {
+  margin-top: 12px;
+  --background: #2563eb;
+  --color: #ffffff;
+  --border-radius: 9px;
+}
